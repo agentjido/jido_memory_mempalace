@@ -138,9 +138,9 @@ defmodule Jido.Memory.MemPalace.Drawer do
         Heuristics.room_for_record(record)
 
     %{
-      wing: wing || "general",
-      hall: hall || "hall_events",
-      room: room || "general",
+      wing: wing,
+      hall: hall,
+      room: room,
       layer:
         Helpers.normalize_optional_string(Keyword.get(opts, :layer)) ||
           Helpers.normalize_optional_string(Helpers.map_get(mempalace, :layer)),
