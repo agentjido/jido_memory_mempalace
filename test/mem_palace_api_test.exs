@@ -90,7 +90,10 @@ defmodule JidoMemoryMempalace.MemPalaceApiTest do
                      "room" => "database"
                    }
                  }
-               }, provider: :mempalace, provider_opts: opts)
+               },
+               provider: :mempalace,
+               provider_opts: opts
+             )
 
     assert {:ok, %Jido.Memory.RetrieveResult{hits: [hit | _]}} =
              Runtime.retrieve(
