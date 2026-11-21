@@ -1,5 +1,10 @@
 # Jido Memory MemPalace
 
+> [!IMPORTANT]
+> **This standalone provider is planned for deprecation.** [Jido Memory](https://github.com/agentjido/jido_memory) is the destination for the MemPalace provider.
+>
+> Verify provider availability, configuration, and access to existing data before changing dependencies.
+
 `jido_memory_mempalace` provides a `Jido.Memory.Provider` implementation for
 MemPalace-style memory systems.
 
